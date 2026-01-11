@@ -1,0 +1,5 @@
+{
+  "name": "Swiss Grid Generator",
+  "description": "A generative layout engine inspired by International Typographic Style (Swiss Style). It features a dynamic 12-column grid algorithm that adapts content based on density, rhythm, and balance preferences.",
+  "requestFramePermissions": []
+}
